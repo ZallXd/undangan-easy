@@ -1,0 +1,282 @@
+.wishas {
+    width: 100%;
+    min-height: 100vh;
+    padding: 4rem 8rem;
+    background-color: var(--bg-color);
+    position: relative;
+    text-align: center;
+}
+
+/* CSS UNTUK LOVE GIFT (div:nth-of-type(1)) DIHAPUS */
+
+/* CSS UNTUK FORM */
+.wishas div:nth-of-type(1) { /* <-- FORM */
+    margin-top: 2rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1), 0 -1px 1px rgba(0, 0, 0, 0.1);
+    border-radius: 15px;
+    padding: 2rem 4rem 4rem;
+}
+
+.wishas div:nth-of-type(1) h2 { 
+    font-size: var(--fontSize-heading-base);
+    font-family: var(--sacramento);
+    font-weight: 400;
+}
+
+.wishas div:nth-of-type(1) > form { 
+    margin-top: 1rem;
+    width: 100%;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    flex-direction: column;
+}
+
+.wishas div:nth-of-type(1) > form label { 
+    display: block;
+    margin-top: 1.4rem;
+    margin-bottom: 4px;
+}
+
+.wishas div:nth-of-type(1) > form input,
+.wishas div:nth-of-type(1) > form select,
+.wishas div:nth-of-type(1) > form textarea { 
+    width: 100%;
+    padding: 0.6rem 1rem;
+    border-radius: 5px;
+    border: 1px solid #000;
+}
+
+.wishas div:nth-of-type(1) > form textarea { 
+    min-height: 6rem;
+}
+
+.wishas div:nth-of-type(1) > form button { 
+    width: 100%;
+    color: #fff;
+    background-color: #000;
+    padding: 0.6rem 0;
+    border-radius: 5px;
+    margin-top: 1rem;
+    border: none;
+    cursor: pointer;
+}
+
+/* --- LIST KOMENTAR CONTAINER --- */
+.wishas div:nth-of-type(2) { 
+    margin-top: 2rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1), 0 -1px 1px rgba(0, 0, 0, 0.1);
+    border-radius: 15px;
+    padding: 2rem 4rem;
+}
+
+.wishas div:nth-of-type(2) ul { 
+    margin-top: 1.4rem;
+    width: 100%;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    flex-direction: column;
+    gap: 1.5rem;
+    min-height: 26rem;
+    max-height: 30rem;
+    overflow-y: auto;
+    padding-right: 0.5rem;
+}
+
+.wishas div:nth-of-type(2) ul::-webkit-scrollbar {
+    width: 4px;
+}
+
+.wishas div:nth-of-type(2) ul::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.wishas div:nth-of-type(2) ul::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 10px;
+}
+
+.wishas div:nth-of-type(2) ul::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+.wishas div:nth-of-type(2) ul li { 
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    gap: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.wishas div:nth-of-type(2) ul li:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+/* --- AVATAR YANG DIPERBAIKI --- */
+.wishas div:nth-of-type(2) ul li div:nth-of-type(1) { 
+    width: 2.8rem;
+    height: 2.8rem;
+    border-radius: 50%;
+    background-color: #192C6B;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 600;
+    line-height: 1;
+    text-transform: uppercase;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* --- DETAIL KOMENTAR YANG DIPERBAIKI --- */
+.wishas div:nth-of-type(2) ul li div:nth-of-type(2) { 
+    margin: 0;
+    padding: 0;
+    text-align: start;
+    box-shadow: none;
+    flex: 1;
+    min-width: 0;
+}
+
+.wishas div:nth-of-type(2) ul li div:nth-of-type(2) h4 { 
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0 0 0.3rem 0;
+    line-height: 1.2;
+    color: #2d3748;
+}
+
+.wishas div:nth-of-type(2) ul li div:nth-of-type(2) p:nth-of-type(1) { 
+    font-size: 0.75rem;
+    font-weight: 400;
+    margin: 0 0 0.5rem 0;
+    line-height: 1.2;
+    color: #718096;
+}
+
+.wishas div:nth-of-type(2) ul li div:nth-of-type(2) p:nth-of-type(2) { 
+    margin: 0;
+    font-weight: 400;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: #4a5568;
+    word-wrap: break-word;
+}
+
+/* --- BUTTON GROUP BAWAH --- */
+.wishas div:nth-of-type(2) .button-grup { 
+    margin: 2rem auto 0;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background-color: #fff;
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.wishas div:nth-of-type(2) .button-grup > span { 
+    background-color: #f7fafc;
+    width: 2.5rem;
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #4a5568;
+    border-left: 1px solid #e2e8f0;
+    border-right: 1px solid #e2e8f0;
+}
+
+.wishas div:nth-of-type(2) .button-grup button { 
+    padding: 0.6rem 1.2rem;
+    border: none;
+    background: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #4a5568;
+    transition: all 0.2s ease;
+}
+
+.wishas div:nth-of-type(2) .button-grup button:hover { 
+    background-color: #f7fafc;
+    color: #2d3748;
+}
+
+.wishas div:nth-of-type(2) .button-grup button:first-child {
+    border-radius: 8px 0 0 8px;
+}
+
+.wishas div:nth-of-type(2) .button-grup button:last-child {
+    border-radius: 0 8px 8px 0;
+}
+
+/* --- SVG DI BAWAH --- */
+.wishas svg:nth-of-type(1) {
+    position: absolute;
+    z-index: -10;
+    top: -12rem;
+    left: 0;
+    right: 0;
+}
+
+.wishas svg:nth-of-type(2) {
+    position: absolute;
+    z-index: -10;
+    left: 0;
+    right: 0;
+    bottom: -15rem;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .wishas {
+        padding: 2rem 1rem;
+    }
+    
+    .wishas div:nth-of-type(1) {
+        padding: 1.5rem 1.5rem 2.5rem;
+    }
+    
+    .wishas div:nth-of-type(2) {
+        padding: 1.5rem 1.5rem;
+    }
+    
+    .wishas div:nth-of-type(2) ul {
+        gap: 1rem;
+        min-height: 20rem;
+        max-height: 25rem;
+    }
+    
+    .wishas div:nth-of-type(2) ul li {
+        gap: 0.8rem;
+    }
+    
+    .wishas div:nth-of-type(2) ul li div:nth-of-type(1) {
+        width: 2.4rem;
+        height: 2.4rem;
+        font-size: 1rem;
+    }
+    
+    .wishas div:nth-of-type(2) ul li div:nth-of-type(2) h4 {
+        font-size: 0.95rem;
+    }
+    
+    .wishas div:nth-of-type(2) ul li div:nth-of-type(2) p:nth-of-type(2) {
+        font-size: 0.85rem;
+    }
+}
